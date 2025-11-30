@@ -6,6 +6,6 @@ Kelas: Kelas
 Repository untuk belajar manajemen konfigurasi, khususnya version control dengan Git dan GitHub.
 
 ## Progress Belajar
-- [] Setup Git lokat
+- [x] Setup Git lokat
 - [] Buat Repository GitHub
 - [] Commit pertama
